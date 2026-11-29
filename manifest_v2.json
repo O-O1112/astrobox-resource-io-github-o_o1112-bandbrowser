@@ -350,28 +350,5 @@
       ]
     }
   },
-  "ext": {
-    "bundledResources": {
-      "required": [
-        {
-          "type": "plugin",
-          "id": "流沙浏览器同步插件"
-        }
-      ],
-      "recommended": [
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandcalc"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandlevel"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.cosmicmerge"
-        }
-      ]
-    }
-  }
+  "ext": {}
 }
